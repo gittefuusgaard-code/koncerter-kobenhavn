@@ -1,31 +1,5 @@
 [
   {
-    "id": "vega-lille-vega-2026-11-28-downtown-july",
-    "artist": "Downtown July",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/downtown-july-2026-11-28",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_DowntownJuly_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
-    "id": "vega-store-vega-2026-11-28-carpark-north",
-    "artist": "Carpark North",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/carpark-north-2026-11-28",
-    "image": "https://payload.vega.dk/media/Vega-Kalender-CarparkNorth-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2026-11-29-arlo-parks",
     "artist": "Arlo Parks",
     "date": "2026-11-29",
@@ -156,19 +130,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2026-12-10-ashes-of-billy",
-    "artist": "Ashes of Billy",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/ashes-of-billy-2026-12-10",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_AshesofBilly_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2026-12-10-holdo",
     "artist": "Holdo",
     "date": "2026-12-10",
@@ -179,6 +140,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/holdo-2026-12-10",
     "image": "https://payload.vega.dk/media/2026-VEGA-Kalender-Holdo-1-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2026-12-10-ashes-of-billy",
+    "artist": "Ashes of Billy",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/ashes-of-billy-2026-12-10",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_AshesofBilly_2026-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -260,19 +234,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2026-12-18-infernal",
-    "artist": "Infernal",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/infernal-2026-12-18",
-    "image": "https://payload.vega.dk/media/Vega-Kalender-Infernal-2-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2026-12-18-the-ocean",
     "artist": "The Ocean",
     "date": "2026-12-18",
@@ -283,6 +244,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/the-ocean-2026-12-18",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_TheOcean_2026-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2026-12-18-infernal",
+    "artist": "Infernal",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/infernal-2026-12-18",
+    "image": "https://payload.vega.dk/media/Vega-Kalender-Infernal-2-1200x630.jpg",
     "source": "VEGA"
   },
   {
