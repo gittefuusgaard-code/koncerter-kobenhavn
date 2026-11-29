@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T00:09:34.093Z",
+  "checkedAt": "2026-11-29T08:06:01.347Z",
   "venues": [
     {
       "venue": "Royal Arena",
@@ -27,7 +27,7 @@
     },
     {
       "venue": "Pumpehuset",
-      "previousFuture": 10,
+      "previousFuture": 11,
       "scrapedFuture": 11,
       "status": "ok"
     }
