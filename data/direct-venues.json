@@ -1,70 +1,5 @@
 [
   {
-    "id": "direct-k-b--hallen-2026-11-28-20-00-august-h-yen---support--alicia-panambi",
-    "artist": "August Høyen - Support: Alicia Panambi",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venue": "K.B. Hallen",
-    "room": "K.B. Hallen",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://kbhallen.dk/event/august-hoyen_2026-11-28/",
-    "image": "https://kbhallen.dk/site/assets/files/4829/august_hoyen_-_pressefoto.1920x1080.jpg",
-    "source": "K.B. Hallen"
-  },
-  {
-    "id": "direct-bremen-teater-2026-11-28-20-30-eva-jin",
-    "artist": "Eva Jin",
-    "date": "2026-11-28",
-    "time": "20:30",
-    "venue": "Bremen Teater",
-    "room": "Bremen Teater",
-    "genre": "Andet",
-    "status": "Udsolgt",
-    "url": "https://www.brementeater.dk/arrangementer/eva-jin",
-    "image": "",
-    "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-bremen-teater-2026-11-28-18-00-eva-jin",
-    "artist": "Eva Jin",
-    "date": "2026-11-28",
-    "time": "18:00",
-    "venue": "Bremen Teater",
-    "room": "Bremen Teater",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.brementeater.dk/arrangementer/eva-jin",
-    "image": "",
-    "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-pumpehuset-2026-11-28--endnu-en-vild-argentinsk-klubaften-med-la-malafamera",
-    "artist": "Endnu en vild argentinsk klubaften med LA MALAFAMERA",
-    "date": "2026-11-28",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/la-malafamera-25/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/la-mala-fluo.jpg",
-    "source": "Pumpehuset"
-  },
-  {
-    "id": "direct-royal-arena-2026-11-28--noah-kahan",
-    "artist": "Noah Kahan",
-    "date": "2026-11-28",
-    "time": "",
-    "venue": "Royal Arena",
-    "room": "Royal Arena",
-    "genre": "Andet",
-    "status": "Udsolgt",
-    "url": "https://www.royalarena.dk/all-events/noah-kahan-tickets-ae1095445",
-    "image": "https://dynamicmedia.livenationinternational.com/z/t/w/f8cc4719-3146-4ff4-954a-b538df901b07.jpg",
-    "source": "Royal Arena"
-  },
-  {
     "id": "direct-pumpehuset-2026-11-29--oplev-the-last-internationale-i-pumpehuset",
     "artist": "Oplev The Last Internationale i Pumpehuset",
     "date": "2026-11-29",
@@ -192,6 +127,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/lil-hawaii/",
     "image": "https://pumpehuset.dk/wp-content/uploads/Lil-Hawaii.jpg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2026-12-17--eurohead---buildupbreakdown---scandinavian-star-i-pumpehuset",
+    "artist": "Eurohead + Buildupbreakdown + Scandinavian Star i Pumpehuset",
+    "date": "2026-12-17",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/night-journeys-presents-eurohead-buildupbreakdown-scandinavian-star/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/eurohead.jpg",
     "source": "Pumpehuset"
   },
   {

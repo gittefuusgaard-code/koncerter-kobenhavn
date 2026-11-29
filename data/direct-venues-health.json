@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-11-28T17:56:58.357Z",
+  "checkedAt": "2026-11-29T00:09:34.093Z",
   "venues": [
     {
       "venue": "Royal Arena",
-      "previousFuture": 11,
+      "previousFuture": 10,
       "scrapedFuture": 0,
       "status": "protected"
     },
     {
       "venue": "K.B. Hallen",
-      "previousFuture": 33,
-      "scrapedFuture": 33,
+      "previousFuture": 32,
+      "scrapedFuture": 32,
       "status": "ok"
     },
     {
@@ -21,18 +21,18 @@
     },
     {
       "venue": "Bremen Teater",
-      "previousFuture": 18,
-      "scrapedFuture": 18,
+      "previousFuture": 16,
+      "scrapedFuture": 16,
       "status": "ok"
     },
     {
       "venue": "Pumpehuset",
-      "previousFuture": 11,
+      "previousFuture": 10,
       "scrapedFuture": 11,
       "status": "ok"
     }
   ],
   "warnings": [
-    "Royal Arena: scraped 0 of 11 previously stored future events; keeping previous snapshot"
+    "Royal Arena: scraped 0 of 10 previously stored future events; keeping previous snapshot"
   ]
 }
