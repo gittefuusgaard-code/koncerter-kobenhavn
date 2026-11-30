@@ -1,31 +1,5 @@
 [
   {
-    "id": "dr-b-rstes-store-julefest-2026-11-29-14-00",
-    "artist": "Børstes store julefest",
-    "date": "2026-11-29",
-    "time": "14:00",
-    "venue": "DR Koncerthuset",
-    "room": "STUDIE 1",
-    "genre": "Andet",
-    "status": "Venteliste",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/boerstes-store-julefest/boerstes-store-julefest-14/",
-    "image": "https://www.drkoncerthuset.dk/media/b5wno1b3/boerste-store-julefest-2.jpg?rxy=0.6301854225723879,0.39498995378860524&width=1600&height=800&v=1dd0d1acec15370&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-when-saints-go-machine-2026-11-29-20-00",
-    "artist": "When Saints Go Machine",
-    "date": "2026-11-29",
-    "time": "20:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/when-saints-go-machine/when-saints-go-machine-2-ekstrakoncert/",
-    "image": "https://www.drkoncerthuset.dk/media/ay4hcbkx/event_31049.jpg?width=1600&height=800&v=1dc8c5bb19be9d0&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-finn-askew-2026-12-04-20-30",
     "artist": "Finn Askew",
     "date": "2026-12-04",
@@ -61,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/gotts-street-park/gotts-street-park-somewhere-here-tour/",
-    "image": "https://www.drkoncerthuset.dk/media/s0keupza/event_34020.jpg?width=1600&height=800&v=1dce208007007b0&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/s0keupza/event_34020.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -74,7 +48,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/drs-store-juleshow/drs-store-juleshow-1/",
-    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?width=1600&height=800&v=1dd4503914e5030&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -1859,6 +1833,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-august-h-yen-med-danmarks-underholdningsorkester-2027-04-03-20-00",
+    "artist": "August Høyen med Danmarks Underholdningsorkester",
+    "date": "2027-04-03",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/august-hoeyen-med-danmarks-underholdningsorkester/august-hoeyen-med-danmarks-underholdningsorkester/",
+    "image": "https://www.drkoncerthuset.dk/media/xrrd5hdn/event_35909.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-brimheim-2027-04-03-21-00",
     "artist": "Brimheim",
     "date": "2027-04-03",
@@ -1970,7 +1957,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/olafur-arnalds/olafur-arnalds/",
     "image": "https://www.drkoncerthuset.dk/media/ei0kmfqq/event_34862.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -2444,6 +2431,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-lucy-darling-2027-06-20-19-00",
+    "artist": "Lucy Darling",
+    "date": "2027-06-20",
+    "time": "19:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/lucy-darling/lucy-darling/",
+    "image": "https://www.drkoncerthuset.dk/media/wzhh3d2n/event_35987.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-dirty-projectors--solo--2027-06-20-19-30",
     "artist": "Dirty Projectors (solo)",
     "date": "2027-06-20",
@@ -2467,6 +2467,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/beethoven-orkestret-bonn/beethoven-orkestret-bonn-kaftan-shirinyan-og-beethoven/",
     "image": "https://www.drkoncerthuset.dk/media/43uj4nrk/event_34861.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-christopher-cross-2027-07-07-20-00",
+    "artist": "Christopher Cross",
+    "date": "2027-07-07",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/christopher-cross/christopher-cross-cjf-2027/",
+    "image": "https://www.drkoncerthuset.dk/media/kgdffzes/event_35991.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2561,15 +2574,15 @@
     "source": "DR Koncerthuset"
   },
   {
-    "id": "dr-oh-land---dr-symfoniorkestret-2027-09-30-19-30",
-    "artist": "Oh Land & DR Symfoniorkestret",
+    "id": "dr-dr-symfoniorkestret---oh-land-2027-09-30-19-30",
+    "artist": "DR Symfoniorkestret & Oh Land",
     "date": "2027-09-30",
     "time": "19:30",
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/oh-land-dr-symfoniorkestret/oh-land-dr-symfoniorkestret-aarstiderne-som-aldrig-foer/",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-symfoniorkestret-oh-land/dr-symfoniorkestret-oh-land-aarstiderne-som-aldrig-foer/",
     "image": "https://www.drkoncerthuset.dk/media/1vihftwq/event_35911.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
@@ -2587,15 +2600,15 @@
     "source": "DR Koncerthuset"
   },
   {
-    "id": "dr-oh-land---dr-symfoniorkestret-2027-10-02-14-00",
-    "artist": "Oh Land & DR Symfoniorkestret",
+    "id": "dr-dr-symfoniorkestret---oh-land-2027-10-02-14-00",
+    "artist": "DR Symfoniorkestret & Oh Land",
     "date": "2027-10-02",
     "time": "14:00",
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/oh-land-dr-symfoniorkestret/oh-land-dr-symfoniorkestret-aarstiderne-som-aldrig-foer-1/",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-symfoniorkestret-oh-land/dr-symfoniorkestret-oh-land-aarstiderne-som-aldrig-foer-1/",
     "image": "https://www.drkoncerthuset.dk/media/1vihftwq/event_35911.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
@@ -2691,6 +2704,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-jacob-dinesen-2027-11-03-20-00",
+    "artist": "Jacob Dinesen",
+    "date": "2027-11-03",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/jacob-dinesen/jacob-dinesen-live-efteraar-2027/",
+    "image": "https://www.drkoncerthuset.dk/media/lfbp31tj/event_35993.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-peter--vig-2027-11-04-20-00",
     "artist": "Peter Øvig",
     "date": "2027-11-04",
@@ -2740,6 +2766,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/rasmus-lyberth/rasmus-lyberth-stilhedens-aand/",
     "image": "https://www.drkoncerthuset.dk/media/uxophp30/event_35291.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-vilma-2027-12-15-20-00",
+    "artist": "VILMA",
+    "date": "2027-12-15",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 2",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/vilma/vilma-naar-du-er-med-juletour/",
+    "image": "https://www.drkoncerthuset.dk/media/n0mhdz1v/event_35963.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   }
 ]
