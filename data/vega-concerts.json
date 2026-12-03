@@ -1,18 +1,5 @@
 [
   {
-    "id": "vega-lille-vega-2026-12-02-pay",
-    "artist": "PAY",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/pay-2026-12-02",
-    "image": "https://payload.vega.dk/media/2026_Kalender_12_12_PAY-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2026-12-03-lord-siva",
     "artist": "Lord Siva",
     "date": "2026-12-03",
@@ -1235,19 +1222,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2027-04-08-kedde",
-    "artist": "KEDDE",
-    "date": "2027-04-08",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/kedde-2027-04-08",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_Kedde_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2027-04-08-fri-a-saiya",
     "artist": "Friða Saiya",
     "date": "2027-04-08",
@@ -1258,6 +1232,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/frida-saiya-2027-04-08",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_FriÃ°a-Saiya_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-04-08-kedde",
+    "artist": "KEDDE",
+    "date": "2027-04-08",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/kedde-2027-04-08",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Kedde_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1703,6 +1690,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-store-vega-2027-06-19-iron---wine",
+    "artist": "Iron & Wine",
+    "date": "2027-06-19",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/iron-and-wine-2027-06-19",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Iron&Wine_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-store-vega-2027-06-21-the-interrupters",
     "artist": "The Interrupters",
     "date": "2027-06-21",
@@ -1716,6 +1716,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-lille-vega-2027-08-28-legobygger123---yungholgi---narkovrag27",
+    "artist": "Legobygger123 + Yungholgi + Narkovrag27",
+    "date": "2027-08-28",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/legobygger123-yungholgi-narkovrag27-2027-08-28",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Legobygger_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-store-vega-2027-09-04-lars-winnerb-ck",
     "artist": "Lars Winnerbäck",
     "date": "2027-09-04",
@@ -1726,6 +1739,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/lars-winnerback-2027-09-04",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_LarsWinnerbacl_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-09-12-the-savage-rose",
+    "artist": "The Savage Rose",
+    "date": "2027-09-12",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/the-savage-rose-2027-09-12",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Savage_Rose_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
