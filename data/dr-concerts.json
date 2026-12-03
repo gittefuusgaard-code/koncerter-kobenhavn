@@ -1885,6 +1885,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-s-ren-ulrik-thomsen---det-glemte-kvarter-x-aarhus-jazz-orchestra-2027-04-09-20-00",
+    "artist": "Søren Ulrik Thomsen & Det Glemte Kvarter x Aarhus Jazz Orchestra",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-ulrik-thomsen-det-glemte-kvarter-x-aarhus-jazz-orchestra/soeren-ulrik-thomsen-det-glemte-kvarter-x-aarhus-jazz-orchestra-1/",
+    "image": "https://www.drkoncerthuset.dk/media/beoddpol/event_35466.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-saraste---brahms-2027-04-10-14-00",
     "artist": "Saraste & Brahms",
     "date": "2027-04-10",
@@ -2054,19 +2067,6 @@
     "source": "DR Koncerthuset"
   },
   {
-    "id": "dr-s-ren-ulrik-thomsen---det-glemte-kvarter-x-aarhus-jazz-orchestra-2027-04-23-19-30",
-    "artist": "Søren Ulrik Thomsen & Det Glemte Kvarter x Aarhus Jazz Orchestra",
-    "date": "2027-04-23",
-    "time": "19:30",
-    "venue": "DR Koncerthuset",
-    "room": "STUDIE 2",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-ulrik-thomsen-det-glemte-kvarter-x-aarhus-jazz-orchestra/soeren-ulrik-thomsen-det-glemte-kvarter-x-aarhus-jazz-orchestra/",
-    "image": "https://www.drkoncerthuset.dk/media/beoddpol/event_35466.jpg?mode=crop&width=1200&height=630&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-mouritz-h-rslev-projektet-2027-04-23-20-00",
     "artist": "Mouritz/Hørslev Projektet",
     "date": "2027-04-23",
@@ -2090,6 +2090,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/petrenko-elgar/petrenko-elgar-1/",
     "image": "https://www.drkoncerthuset.dk/media/jf3nbrof/event_30986.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-marc-almond-2027-04-24-21-00",
+    "artist": "Marc Almond",
+    "date": "2027-04-24",
+    "time": "21:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/marc-almond/marc-almond/",
+    "image": "https://www.drkoncerthuset.dk/media/txafwrk4/event_36033.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2649,6 +2662,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/ballroom-dreams/ballroom-dreams-music-dancing-1/",
     "image": "https://www.drkoncerthuset.dk/media/aghjqjnd/event_35724.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-poul-krebs---henning-kvitnes-2027-10-09-20-00",
+    "artist": "Poul Krebs & Henning Kvitnes",
+    "date": "2027-10-09",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/poul-krebs-henning-kvitnes/poul-krebs-henning-kvitnes/",
+    "image": "https://www.drkoncerthuset.dk/media/dohbhdnl/poul-krebs_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
