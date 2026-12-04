@@ -1170,6 +1170,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-lille-vega-2027-04-03-paris-jackson",
+    "artist": "Paris Jackson",
+    "date": "2027-04-03",
+    "time": "20:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/paris-jackson-2027-04-03",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Paris_Jackson_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-lille-vega-2027-04-04-ye-vagabonds",
     "artist": "Ye Vagabonds",
     "date": "2027-04-04",
