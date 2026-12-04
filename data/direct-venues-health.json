@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T15:30:15.899Z",
+  "checkedAt": "2026-12-04T22:50:57.399Z",
   "venues": [
     {
       "venue": "Royal Arena",
@@ -9,7 +9,7 @@
     },
     {
       "venue": "K.B. Hallen",
-      "previousFuture": 32,
+      "previousFuture": 33,
       "scrapedFuture": 33,
       "status": "ok"
     },
@@ -21,7 +21,7 @@
     },
     {
       "venue": "Bremen Teater",
-      "previousFuture": 14,
+      "previousFuture": 15,
       "scrapedFuture": 15,
       "status": "ok"
     },
