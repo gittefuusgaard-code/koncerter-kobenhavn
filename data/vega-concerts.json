@@ -1,28 +1,15 @@
 [
   {
-    "id": "vega-store-vega-2026-12-03-lord-siva",
-    "artist": "Lord Siva",
-    "date": "2026-12-03",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/lord-siva-2026-12-03",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_LordSiva_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
-    "id": "vega-lille-vega-2026-12-03-noridc-plus---liveurope-festival-2026",
-    "artist": "NORIDC PLUS - Liveurope Festival 2026",
-    "date": "2026-12-03",
+    "id": "vega-lille-vega-2026-12-05-guzo",
+    "artist": "GUZO",
+    "date": "2026-12-05",
     "time": "20:00",
     "venue": "Lille VEGA",
     "room": "Lille VEGA",
     "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/nordic-plus-2026-12-03",
-    "image": "https://payload.vega.dk/media/VEGA-Liveurope-Festival-vegadk-1200x630.jpg",
+    "status": "Udsolgt",
+    "url": "https://vega.dk/event/guzo-2026-12-05",
+    "image": "https://payload.vega.dk/media/2026_Kalender_GUZO-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -36,19 +23,6 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/roya-2026-12-05",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_ROYA_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
-    "id": "vega-lille-vega-2026-12-05-guzo",
-    "artist": "GUZO",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/guzo-2026-12-05",
-    "image": "https://payload.vega.dk/media/2026_Kalender_GUZO-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -306,7 +280,7 @@
     "venue": "Store VEGA",
     "room": "Store VEGA",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Udsolgt",
     "url": "https://vega.dk/event/outlandish-2026-12-29",
     "image": "https://payload.vega.dk/media/Hjemmeside_Kalender_Outlandish_2026-1200x630.jpg",
     "source": "VEGA"
@@ -923,19 +897,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-03-11-romes",
-    "artist": "ROMES",
-    "date": "2027-03-11",
-    "time": "21:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/romes-2027-03-11",
-    "image": "https://payload.vega.dk/media/VEGA_kalender_ROMES_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-03-11-school-of-x",
     "artist": "School of X",
     "date": "2027-03-11",
@@ -946,6 +907,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/school-of-x-2027-03-11",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_School_of_X_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-03-11-romes",
+    "artist": "ROMES",
+    "date": "2027-03-11",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/romes-2027-03-11",
+    "image": "https://payload.vega.dk/media/VEGA_kalender_ROMES_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1014,16 +988,16 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-03-19-fimiguerrero",
-    "artist": "Fimiguerrero",
-    "date": "2027-03-19",
-    "time": "21:00",
+    "id": "vega-lille-vega-2027-03-18-daniel-schulz",
+    "artist": "Daniel Schulz",
+    "date": "2027-03-18",
+    "time": "20:00",
     "venue": "Lille VEGA",
     "room": "Lille VEGA",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://vega.dk/event/fimiguerrero-2027-03-19",
-    "image": "https://payload.vega.dk/media/Fimiguerrero_VEGA_Kalender_2026-700x550.jpg",
+    "url": "https://vega.dk/event/daniel-schulz-2027-03-18",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_DanielSchulz_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1037,6 +1011,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/oskar-med-k-2027-03-19",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Oskarmedk_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-03-19-fimiguerrero",
+    "artist": "Fimiguerrero",
+    "date": "2027-03-19",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/fimiguerrero-2027-03-19",
+    "image": "https://payload.vega.dk/media/Fimiguerrero_VEGA_Kalender_2026-700x550.jpg",
     "source": "VEGA"
   },
   {
@@ -1222,19 +1209,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-04-08-fri-a-saiya",
-    "artist": "Friða Saiya",
-    "date": "2027-04-08",
-    "time": "21:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/frida-saiya-2027-04-08",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_FriÃ°a-Saiya_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-04-08-kedde",
     "artist": "KEDDE",
     "date": "2027-04-08",
@@ -1245,6 +1219,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/kedde-2027-04-08",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Kedde_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-08-fri-a-saiya",
+    "artist": "Friða Saiya",
+    "date": "2027-04-08",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/frida-saiya-2027-04-08",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_FriÃ°a-Saiya_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1362,6 +1349,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/shinyhunt-2027-04-17",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_shinyhunt_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-22-jadu-heart",
+    "artist": "Jadu Heart",
+    "date": "2027-04-22",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/jadu-heart-2027-04-22",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Jadu Heart_2027-1-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1713,6 +1713,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/the-interrupters-2027-06-21",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Theinterpreturs_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-08-09-chanel-beads",
+    "artist": "Chanel Beads",
+    "date": "2027-08-09",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/chanel-beads-2027-08-09",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_ChanelBeads_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
