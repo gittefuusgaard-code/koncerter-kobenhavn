@@ -35,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/gotts-street-park/gotts-street-park-somewhere-here-tour/",
-    "image": "https://www.drkoncerthuset.dk/media/s0keupza/event_34020.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/s0keupza/event_34020.jpg?width=1600&height=800&v=1dce208007007b0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -48,7 +48,7 @@
     "genre": "Andet",
     "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/drs-store-juleshow/drs-store-juleshow-1/",
-    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?width=1600&height=800&v=1dd4503914e5030&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -61,7 +61,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/trine-therkelsen/trine-therkelsen-juleminder/",
-    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?width=1600&height=800&v=1dcaca6ad755a10&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -74,7 +74,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/trine-therkelsen/trine-therkelsen-juleminder-1/",
-    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?width=1600&height=800&v=1dcaca6ad755a10&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -449,7 +449,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-bands-nytaarskoncert/dr-big-bands-nytaarskoncert-med-miho-hazama-cecile-mclorin-salvant-sullivan-fortner/",
     "image": "https://www.drkoncerthuset.dk/media/cm0i0erz/event_32739.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -488,7 +488,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-bands-nytaarskoncert/dr-big-bands-nytaarskoncert-med-miho-hazama-cecile-mclorin-salvant-sullivan-fortner-1/",
     "image": "https://www.drkoncerthuset.dk/media/cm0i0erz/event_32739.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -855,6 +855,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/almost-monday/almost-monday-thank-god-it-s-almost-monday-tour/",
     "image": "https://www.drkoncerthuset.dk/media/bief3am0/event_35225.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-skolekoncert--dr-big-band---joe-lovano-2027-02-05-12-00",
+    "artist": "Skolekoncert: DR Big Band & Joe Lovano",
+    "date": "2027-02-05",
+    "time": "12:00",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 2",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/skolekoncert-dr-big-band-joe-lovano/skolekoncert-dr-big-band-joe-lovano-maalgruppe-gymnasieelever/",
+    "image": "https://www.drkoncerthuset.dk/media/x3seziis/event_36005.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2763,7 +2776,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/ministry-of-sound-classical/ministry-of-sound-classical-2/",
     "image": "https://www.drkoncerthuset.dk/media/lvqjjfns/event_34999.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
