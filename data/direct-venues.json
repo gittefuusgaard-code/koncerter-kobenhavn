@@ -598,6 +598,19 @@
     "source": "K.B. Hallen"
   },
   {
+    "id": "direct-bremen-teater-2027-04-10-20-30-christian-fuhlendorff",
+    "artist": "Christian Fuhlendorff",
+    "date": "2027-04-10",
+    "time": "20:30",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
     "id": "direct-k-b--hallen-2027-04-27-18-00-in-flames---speciel-guest--trivium---support--paleface-swiss---opening-support--vola",
     "artist": "In Flames - Speciel guest: Trivium + support: Paleface swiss + opening support: Vola",
     "date": "2027-04-27",
@@ -686,6 +699,19 @@
     "status": "Billetter",
     "url": "https://kbhallen.dk/event/jorja-smith_2027-06-05/",
     "image": "https://kbhallen.dk/site/assets/files/4986/js_alive_content_day-000095780004.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-k-b--hallen-2027-09-15-20-00-all-time-low",
+    "artist": "All Time Low",
+    "date": "2027-09-15",
+    "time": "20:00",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/all-time-low_2027-09-15/",
+    "image": "https://kbhallen.dk/site/assets/files/5103/all_time_low_main_press_photos.1920x1080.jpg",
     "source": "K.B. Hallen"
   },
   {
