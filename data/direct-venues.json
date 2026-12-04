@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-03--roben---knud-vender-tilbage-til-pumpehuset-i-december-2026",
-    "artist": "Roben & Knud vender tilbage til Pumpehuset i december 2026",
-    "date": "2026-12-03",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/roben-knud-12/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/robenknud-10-1-e1768903617203.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-bremen-teater-2026-12-05-20-00-adnan",
     "artist": "Adnan",
     "date": "2026-12-05",
@@ -153,6 +140,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/protoned-christmas-rave-5/",
     "image": "https://pumpehuset.dk/wp-content/uploads/c279267c-2169-4f6d-8017-cc93eeec936d.jpeg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2026-12-29--christian-br-ns-fejrer-25--rs-jubil-um-i-pumpehuset",
+    "artist": "Christian Brøns fejrer 25 års jubilæum i Pumpehuset",
+    "date": "2026-12-29",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/christian-broens/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Christian-Broens.jpg",
     "source": "Pumpehuset"
   },
   {
