@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr-finn-askew-2026-12-04-20-30",
-    "artist": "Finn Askew",
-    "date": "2026-12-04",
-    "time": "20:30",
-    "venue": "DR Koncerthuset",
-    "room": "STUDIE 3",
-    "genre": "Andet",
-    "status": "Venteliste",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/finn-askew/finn-askew/",
-    "image": "https://www.drkoncerthuset.dk/media/2udbkwxo/event_35431.jpg?width=1600&height=800&v=1dd56654cb0e550&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-dr-s-store-juleshow-2026-12-05-15-45",
     "artist": "DR's Store Juleshow",
     "date": "2026-12-05",
@@ -87,7 +74,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/aaret-der-gik-2026/aaret-der-gik-2026/",
-    "image": "https://www.drkoncerthuset.dk/media/oykcumk0/event_35232.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/oykcumk0/event_35232.jpg?width=1600&height=800&v=1dd45038ea55040&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -855,19 +842,6 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/almost-monday/almost-monday-thank-god-it-s-almost-monday-tour/",
     "image": "https://www.drkoncerthuset.dk/media/bief3am0/event_35225.jpg?mode=crop&width=1200&height=630&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-skolekoncert--dr-big-band---joe-lovano-2027-02-05-12-00",
-    "artist": "Skolekoncert: DR Big Band & Joe Lovano",
-    "date": "2027-02-05",
-    "time": "12:00",
-    "venue": "DR Koncerthuset",
-    "room": "STUDIE 2",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/skolekoncert-dr-big-band-joe-lovano/skolekoncert-dr-big-band-joe-lovano-maalgruppe-gymnasieelever/",
-    "image": "https://www.drkoncerthuset.dk/media/x3seziis/event_36005.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2483,6 +2457,58 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-verdens-bedste-soundtracks-2027-06-09-19-30",
+    "artist": "Verdens bedste soundtracks",
+    "date": "2027-06-09",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/verdens-bedste-soundtracks/verdens-bedste-soundtracks-ikoniske-oejeblikke-med-dr-symfoniorkestret/",
+    "image": "https://www.drkoncerthuset.dk/media/c5wfx0za/event_35915.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-verdens-bedste-soundtracks-2027-06-10-19-30",
+    "artist": "Verdens bedste soundtracks",
+    "date": "2027-06-10",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/verdens-bedste-soundtracks/verdens-bedste-soundtracks-ikoniske-oejeblikke-med-dr-symfoniorkestret-1/",
+    "image": "https://www.drkoncerthuset.dk/media/c5wfx0za/event_35915.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-verdens-bedste-soundtracks-2027-06-11-19-30",
+    "artist": "Verdens bedste soundtracks",
+    "date": "2027-06-11",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/verdens-bedste-soundtracks/verdens-bedste-soundtracks-ikoniske-oejeblikke-med-dr-symfoniorkestret-2/",
+    "image": "https://www.drkoncerthuset.dk/media/c5wfx0za/event_35915.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-verdens-bedste-soundtracks-2027-06-12-15-00",
+    "artist": "Verdens bedste soundtracks",
+    "date": "2027-06-12",
+    "time": "15:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/verdens-bedste-soundtracks/verdens-bedste-soundtracks-ikoniske-oejeblikke-med-dr-symfoniorkestret-3/",
+    "image": "https://www.drkoncerthuset.dk/media/c5wfx0za/event_35915.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-lucy-darling-2027-06-20-19-00",
     "artist": "Lucy Darling",
     "date": "2027-06-20",
@@ -2490,7 +2516,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/lucy-darling/lucy-darling/",
     "image": "https://www.drkoncerthuset.dk/media/wzhh3d2n/event_35987.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
