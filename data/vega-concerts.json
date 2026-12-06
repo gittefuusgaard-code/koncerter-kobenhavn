@@ -1,31 +1,5 @@
 [
   {
-    "id": "vega-lille-vega-2026-12-05-guzo",
-    "artist": "GUZO",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/guzo-2026-12-05",
-    "image": "https://payload.vega.dk/media/2026_Kalender_GUZO-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
-    "id": "vega-store-vega-2026-12-05-roya",
-    "artist": "ROYA",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/roya-2026-12-05",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_ROYA_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2026-12-06-trold-for-b-rn",
     "artist": "TROLD for børn",
     "date": "2026-12-06",
