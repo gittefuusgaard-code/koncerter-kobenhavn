@@ -1,31 +1,5 @@
 [
   {
-    "id": "direct-bremen-teater-2026-12-05-20-00-adnan",
-    "artist": "Adnan",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "venue": "Bremen Teater",
-    "room": "Bremen Teater",
-    "genre": "Andet",
-    "status": "Udsolgt",
-    "url": "https://www.brementeater.dk/arrangementer/adnan",
-    "image": "",
-    "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-pumpehuset-2026-12-05--oplev-otto-knows-i-pumpehuset",
-    "artist": "Oplev Otto Knows i Pumpehuset",
-    "date": "2026-12-05",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/otto-knows/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/Otto-Knows-scaled.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-royal-arena-2026-12-07--bryan-adams",
     "artist": "Bryan Adams",
     "date": "2026-12-07",
@@ -153,6 +127,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/christian-broens/",
     "image": "https://pumpehuset.dk/wp-content/uploads/Christian-Broens.jpg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-01--den-anden-side-inviterer-til-nyt-rsfejring-sammen-med-pumpehuset",
+    "artist": "Den Anden Side inviterer til nytårsfejring sammen med Pumpehuset",
+    "date": "2027-01-01",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/club-27-silvester-25h-new-years-celebration/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Silvester-web.jpg",
     "source": "Pumpehuset"
   },
   {
@@ -323,6 +310,32 @@
     "url": "https://kbhallen.dk/event/jonah-blacksmith_2027-02-12/",
     "image": "https://kbhallen.dk/site/assets/files/5007/jb-arenafilm27_prismic.1920x1080.png",
     "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-bremen-teater-2027-02-13-18-00-frank-hvam",
+    "artist": "Frank Hvam",
+    "date": "2027-02-13",
+    "time": "18:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Udsolgt",
+    "url": "https://www.brementeater.dk/arrangementer/frank-hvam",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
+    "id": "direct-bremen-teater-2027-02-13-20-30-frank-hvam",
+    "artist": "Frank Hvam",
+    "date": "2027-02-13",
+    "time": "20:30",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Udsolgt",
+    "url": "https://www.brementeater.dk/arrangementer/frank-hvam",
+    "image": "",
+    "source": "Bremen Teater"
   },
   {
     "id": "direct-pumpehuset-2027-02-13--a-good-year",
@@ -635,6 +648,32 @@
     "url": "https://kbhallen.dk/event/bill-bailey_2027-04-29/",
     "image": "https://kbhallen.dk/site/assets/files/4947/bill_bailey_landscape_clean.1920x1080.jpg",
     "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-bremen-teater-2027-05-22-18-00-frank-hvam",
+    "artist": "Frank Hvam",
+    "date": "2027-05-22",
+    "time": "18:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/frank-hvam",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
+    "id": "direct-bremen-teater-2027-05-22-20-00-frank-hvam",
+    "artist": "Frank Hvam",
+    "date": "2027-05-22",
+    "time": "20:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/frank-hvam",
+    "image": "",
+    "source": "Bremen Teater"
   },
   {
     "id": "direct-bremen-teater-2027-06-03-18-00-casper-christensen",
