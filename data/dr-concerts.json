@@ -1,57 +1,5 @@
 [
   {
-    "id": "dr-dr-s-store-juleshow-2026-12-05-15-45",
-    "artist": "DR's Store Juleshow",
-    "date": "2026-12-05",
-    "time": "15:45",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Venteliste",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/drs-store-juleshow/drs-store-juleshow/",
-    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?width=1600&height=800&v=1dd4503914e5030&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-gotts-street-park-2026-12-05-19-30",
-    "artist": "Gotts Street Park",
-    "date": "2026-12-05",
-    "time": "19:30",
-    "venue": "DR Koncerthuset",
-    "room": "STUDIE 3",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/gotts-street-park/gotts-street-park-somewhere-here-tour/",
-    "image": "https://www.drkoncerthuset.dk/media/s0keupza/event_34020.jpg?width=1600&height=800&v=1dce208007007b0&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-dr-s-store-juleshow-2026-12-05-19-45",
-    "artist": "DR's Store Juleshow",
-    "date": "2026-12-05",
-    "time": "19:45",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Venteliste",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/drs-store-juleshow/drs-store-juleshow-1/",
-    "image": "https://www.drkoncerthuset.dk/media/uzca5plo/event_35197.jpg?width=1600&height=800&v=1dd4503914e5030&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-trine-therkelsen-2026-12-06-14-00",
-    "artist": "Trine Therkelsen",
-    "date": "2026-12-06",
-    "time": "14:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/trine-therkelsen/trine-therkelsen-juleminder/",
-    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?width=1600&height=800&v=1dcaca6ad755a10&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-trine-therkelsen-2026-12-06-19-00",
     "artist": "Trine Therkelsen",
     "date": "2026-12-06",
