@@ -247,6 +247,19 @@
     "source": "Bremen Teater"
   },
   {
+    "id": "direct-k-b--hallen-2027-01-30-18-30-bullet-for-my-valentine---plus-very-special-guests--pendulum",
+    "artist": "Bullet For My Valentine - Plus very Special Guests: Pendulum",
+    "date": "2027-01-30",
+    "time": "18:30",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/bullet-for-my-valentine_2027-01-30/",
+    "image": "https://kbhallen.dk/site/assets/files/5011/4201998d_bfmv_press_photo_2.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
     "id": "direct-bremen-teater-2027-01-30-18-00-christian-fuhlendorff",
     "artist": "Christian Fuhlendorff",
     "date": "2027-01-30",
@@ -271,19 +284,6 @@
     "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
     "image": "",
     "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-k-b--hallen-2027-01-30-18-30-bullet-for-my-valentine---plus-very-special-guests--pendulum",
-    "artist": "Bullet For My Valentine - Plus very Special Guests: Pendulum",
-    "date": "2027-01-30",
-    "time": "18:30",
-    "venue": "K.B. Hallen",
-    "room": "K.B. Hallen",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://kbhallen.dk/event/bullet-for-my-valentine_2027-01-30/",
-    "image": "https://kbhallen.dk/site/assets/files/5011/4201998d_bfmv_press_photo_2.1920x1080.jpg",
-    "source": "K.B. Hallen"
   },
   {
     "id": "direct-k-b--hallen-2027-02-06-17-00-the-galactic-darts-showdown",
