@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr-trine-therkelsen-2026-12-06-19-00",
-    "artist": "Trine Therkelsen",
-    "date": "2026-12-06",
-    "time": "19:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/trine-therkelsen/trine-therkelsen-juleminder-1/",
-    "image": "https://www.drkoncerthuset.dk/media/tvolrpwq/event_32830.jpg?width=1600&height=800&v=1dcaca6ad755a10&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr--ret-der-gik-2026-2026-12-09-19-45",
     "artist": "Året der gik 2026",
     "date": "2026-12-09",
@@ -20,7 +7,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/aaret-der-gik-2026/aaret-der-gik-2026/",
     "image": "https://www.drkoncerthuset.dk/media/oykcumk0/event_35232.jpg?width=1600&height=800&v=1dd45038ea55040&quality=80",
     "source": "DR Koncerthuset"
@@ -228,7 +215,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil/",
     "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -1131,6 +1118,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-aziz-ansari-2027-02-20-19-00",
+    "artist": "Aziz Ansari",
+    "date": "2027-02-20",
+    "time": "19:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/aziz-ansari/aziz-ansari-hypothetical-tour/",
+    "image": "https://www.drkoncerthuset.dk/media/ydqnew3z/event_36105.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-mindekoncert-nicolai-munch-hansen-2027-02-20-20-30",
     "artist": "Mindekoncert Nicolai Munch-Hansen",
     "date": "2027-02-20",
@@ -1349,6 +1349,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/luisi-igor-levit/luisi-igor-levit-1/",
     "image": "https://www.drkoncerthuset.dk/media/gmwgvqxm/event_30980.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-lay-2027-03-05-20-00",
+    "artist": "LAY",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 4",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/lay/lay/",
+    "image": "https://www.drkoncerthuset.dk/media/jlha5u22/event_36107.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2392,6 +2405,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-iliza-shlesinger-2027-05-29-20-00",
+    "artist": "Iliza Shlesinger",
+    "date": "2027-05-29",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/iliza-shlesinger/iliza-shlesinger-free-nights-and-weekends/",
+    "image": "https://www.drkoncerthuset.dk/media/crxju45k/event_36004.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-mitsuko-uchida---l-onie-sonnings-musikpris-2027-2027-05-30-14-00",
     "artist": "Mitsuko Uchida - Léonie Sonnings Musikpris 2027",
     "date": "2027-05-30",
@@ -2662,6 +2688,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/poul-krebs-henning-kvitnes/poul-krebs-henning-kvitnes/",
     "image": "https://www.drkoncerthuset.dk/media/dohbhdnl/poul-krebs_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-lakes---fires-2027-10-09-20-30",
+    "artist": "Lakes & Fires",
+    "date": "2027-10-09",
+    "time": "20:30",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 3",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/lakes-fires/lakes-fires/",
+    "image": "https://www.drkoncerthuset.dk/media/uwunkqj1/event_36081.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
