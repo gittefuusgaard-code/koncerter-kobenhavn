@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-royal-arena-2026-12-07--bryan-adams",
-    "artist": "Bryan Adams",
-    "date": "2026-12-07",
-    "time": "",
-    "venue": "Royal Arena",
-    "room": "Royal Arena",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.royalarena.dk/all-events/bryan-adams-tickets-ae1392",
-    "image": "https://networksites.livenationinternational.com/networksites/orphotuw/bryan-adams-clean.png",
-    "source": "Royal Arena"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-10--roben---knud-vender-tilbage-til-pumpehuset-i-december-2026",
     "artist": "Roben & Knud vender tilbage til Pumpehuset i december 2026",
     "date": "2026-12-10",
@@ -143,6 +130,19 @@
     "source": "Pumpehuset"
   },
   {
+    "id": "direct-k-b--hallen-2027-01-15-20-00-reality-awards-2027",
+    "artist": "Reality awards 2027",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/reality-awards-2027_2027-01-15/",
+    "image": "https://kbhallen.dk/site/assets/files/5107/reality_awards_2027_16-9.1920x1080.png",
+    "source": "K.B. Hallen"
+  },
+  {
     "id": "direct-pumpehuset-2027-01-15--vinterbyhaven-vender-tilbage-i-2027",
     "artist": "Vinterbyhaven vender tilbage i 2027",
     "date": "2027-01-15",
@@ -215,7 +215,7 @@
     "venue": "Bremen Teater",
     "room": "Bremen Teater",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Udsolgt",
     "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
     "image": "",
     "source": "Bremen Teater"
@@ -777,6 +777,19 @@
     "status": "Billetter",
     "url": "https://kbhallen.dk/event/within-temptation_2027-10-12/",
     "image": "https://kbhallen.dk/site/assets/files/5092/wt_rahi_rezvani_2026_1.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-k-b--hallen-2027-10-14-20-00-beth-hart",
+    "artist": "Beth Hart",
+    "date": "2027-10-14",
+    "time": "20:00",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/beth-hart_2027-10-14/",
+    "image": "https://kbhallen.dk/site/assets/files/5099/2024_by_greg_waterman.1920x1080.jpg",
     "source": "K.B. Hallen"
   },
   {
