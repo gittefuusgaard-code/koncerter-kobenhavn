@@ -705,7 +705,7 @@
     "id": "vega-store-vega-2027-02-26-hugorm",
     "artist": "Hugorm",
     "date": "2027-02-26",
-    "time": "21:00",
+    "time": "20:00",
     "venue": "Store VEGA",
     "room": "Store VEGA",
     "genre": "Andet",
@@ -718,7 +718,7 @@
     "id": "vega-store-vega-2027-02-27-hugorm",
     "artist": "Hugorm",
     "date": "2027-02-27",
-    "time": "21:00",
+    "time": "20:00",
     "venue": "Store VEGA",
     "room": "Store VEGA",
     "genre": "Andet",
@@ -1271,6 +1271,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/144hz-2027-04-15",
     "image": "https://payload.vega.dk/media/VEGA_kalender_144HZ_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-04-15-marie-key---ekstrakoncert",
+    "artist": "Marie Key - Ekstrakoncert",
+    "date": "2027-04-15",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/marie-key-2-ekstrakoncert-2027-04-15",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_MarieKey_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
