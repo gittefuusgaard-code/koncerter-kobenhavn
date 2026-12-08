@@ -98,7 +98,7 @@
     "venue": "DR Koncerthuset",
     "room": "STUDIE 2",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/a-jazzy-christmas/a-jazzy-christmas-2/",
     "image": "https://www.drkoncerthuset.dk/media/zmvpwzhu/event_32738.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -215,7 +215,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil/",
     "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -1869,6 +1869,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dad-harmony/dad-harmony/",
     "image": "https://www.drkoncerthuset.dk/media/4gvpzk3u/event_35353.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-susanne-sundf-r-2027-04-11-20-00",
+    "artist": "Susanne Sundfør",
+    "date": "2027-04-11",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/susanne-sundfoer/susanne-sundfoer/",
+    "image": "https://www.drkoncerthuset.dk/media/vq1phdmy/event_36111.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
