@@ -507,19 +507,6 @@
     "source": "K.B. Hallen"
   },
   {
-    "id": "direct-pumpehuset-2027-03-24--loui-henderson",
-    "artist": "Loui Henderson",
-    "date": "2027-03-24",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/loui-henderson/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/LouiHenderson_FDSF_AsgerRyoeBorberg_20260624_53-e1790671911194.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-k-b--hallen-2027-03-27-20-00-megadeth---support--black-label-society---testament",
     "artist": "Megadeth - Support: Black Label Society + Testament",
     "date": "2027-03-27",
@@ -531,6 +518,32 @@
     "url": "https://kbhallen.dk/event/megadeth_2027-03-27/",
     "image": "https://kbhallen.dk/site/assets/files/4977/photo1.1920x1080.jpg",
     "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-pumpehuset-2027-04-04--wargasm",
+    "artist": "WARGASM",
+    "date": "2027-04-04",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/wargasm/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Wargasm.jpg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2027-04-05--oplev-skinshape-i-pumpehuset",
+    "artist": "Oplev Skinshape i Pumpehuset",
+    "date": "2027-04-05",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/skinshape/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Skinshape.jpg",
+    "source": "Pumpehuset"
   },
   {
     "id": "direct-bremen-teater-2027-04-07-18-00-casper-christensen",
