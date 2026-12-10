@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr--ret-der-gik-2026-2026-12-09-19-45",
-    "artist": "Året der gik 2026",
-    "date": "2026-12-09",
-    "time": "19:45",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Venteliste",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/aaret-der-gik-2026/aaret-der-gik-2026/",
-    "image": "https://www.drkoncerthuset.dk/media/oykcumk0/event_35232.jpg?width=1600&height=800&v=1dd45038ea55040&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-dr-pigekorets-jul-2026-12-12-18-30",
     "artist": "DR Pigekorets Jul",
     "date": "2026-12-12",
@@ -20,7 +7,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul/",
     "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -46,7 +33,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul-1/",
     "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -72,7 +59,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul-2/",
     "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -85,7 +72,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul-3/",
     "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -124,7 +111,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/",
     "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -657,7 +644,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/duellen/duellen-morricone-og-den-sidste-blodsdraabe-3/",
     "image": "https://www.drkoncerthuset.dk/media/j5jgbg2b/event_31106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -670,7 +657,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/duellen/duellen-morricone-og-den-sidste-blodsdraabe/",
     "image": "https://www.drkoncerthuset.dk/media/j5jgbg2b/event_31106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -683,7 +670,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/duellen/duellen-morricone-og-den-sidste-blodsdraabe-1/",
     "image": "https://www.drkoncerthuset.dk/media/j5jgbg2b/event_31106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -709,7 +696,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/duellen/duellen-morricone-og-den-sidste-blodsdraabe-2/",
     "image": "https://www.drkoncerthuset.dk/media/j5jgbg2b/event_31106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -763,7 +750,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/popelka-missa-solemnis/popelka-missa-solemnis/",
-    "image": "https://www.drkoncerthuset.dk/media/o2fnnql2/event_30978.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/kbhlc5re/katharina-konradi_foto-simonpauly_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -789,7 +776,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/popelka-missa-solemnis/popelka-missa-solemnis-1/",
-    "image": "https://www.drkoncerthuset.dk/media/o2fnnql2/event_30978.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/kbhlc5re/katharina-konradi_foto-simonpauly_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2050,7 +2037,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/petrenko-elgar/petrenko-elgar/",
-    "image": "https://www.drkoncerthuset.dk/media/jf3nbrof/event_30986.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/ftghpyds/petrenko-og-elgar_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2076,7 +2063,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/petrenko-elgar/petrenko-elgar-1/",
-    "image": "https://www.drkoncerthuset.dk/media/jf3nbrof/event_30986.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/ftghpyds/petrenko-og-elgar_2550x1275.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2935,6 +2922,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss/soeren-huss-danmarks-underholdningsorkester/",
     "image": "https://www.drkoncerthuset.dk/media/1nsljrl3/event_36126.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-knud-romer---wash-your-dirty-money-with-my-art-2027-12-01-19-30",
+    "artist": "Knud Romer & Wash Your Dirty Money With My Art",
+    "date": "2027-12-01",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 2",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/knud-romer-wash-your-dirty-money-with-my-art/knud-romer-wash-your-dirty-money-with-my-art-sidste-jul-2027/",
+    "image": "https://www.drkoncerthuset.dk/media/e0yfdcbw/event_36035.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
