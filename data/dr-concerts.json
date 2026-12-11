@@ -9,7 +9,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul/",
-    "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?width=1600&height=800&v=1dcd3e093c0e6a0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -22,7 +22,7 @@
     "genre": "Andet",
     "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/a-jazzy-christmas/a-jazzy-christmas/",
-    "image": "https://www.drkoncerthuset.dk/media/zmvpwzhu/event_32738.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1jehzur4/drbb-a-jazzy-christmas_2550x1275px.jpg?width=1600&height=800&v=1dd70f1444959f0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -35,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/dr-pigekorets-jul/dr-pigekorets-jul-1/",
-    "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/gxunozel/event_32755.jpg?width=1600&height=800&v=1dcd3e093c0e6a0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -48,7 +48,7 @@
     "genre": "Andet",
     "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/a-jazzy-christmas/a-jazzy-christmas-1/",
-    "image": "https://www.drkoncerthuset.dk/media/zmvpwzhu/event_32738.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1jehzur4/drbb-a-jazzy-christmas_2550x1275px.jpg?width=1600&height=800&v=1dd70f1444959f0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -1791,6 +1791,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/hannigan-aastrand-lykke/hannigan-aastrand-lykke/",
     "image": "https://www.drkoncerthuset.dk/media/2ckf4z5n/event_30983.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-nouvelle-vague-2027-04-01-20-00",
+    "artist": "Nouvelle Vague",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 2",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/nouvelle-vague/nouvelle-vague/",
+    "image": "https://www.drkoncerthuset.dk/media/nihlrtgr/event_36132.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
