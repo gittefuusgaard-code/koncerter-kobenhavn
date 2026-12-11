@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-10--roben---knud-vender-tilbage-til-pumpehuset-i-december-2026",
-    "artist": "Roben & Knud vender tilbage til Pumpehuset i december 2026",
-    "date": "2026-12-10",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/roben-knud-13/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/robenknud-10-1-e1768903617203.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-royal-arena-2026-12-11--phoebe-bridgers",
     "artist": "Phoebe Bridgers",
     "date": "2026-12-11",
@@ -466,6 +453,32 @@
     "url": "https://www.royalarena.dk/all-events/emma-sehested-h%C3%B8eg-tickets-ae1524379",
     "image": "https://dynamicmedia.livenationinternational.com/y/c/i/3b088466-e800-4fa0-8c56-a23dd8eb0a87.jpg",
     "source": "Royal Arena"
+  },
+  {
+    "id": "direct-bremen-teater-2027-03-07-19-00-comedy-mod-cancer",
+    "artist": "Comedy Mod Cancer",
+    "date": "2027-03-07",
+    "time": "19:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/comedy-mod-cancer",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
+    "id": "direct-bremen-teater-2027-03-07-15-00-comedy-mod-cancer",
+    "artist": "Comedy Mod Cancer",
+    "date": "2027-03-07",
+    "time": "15:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/comedy-mod-cancer",
+    "image": "",
+    "source": "Bremen Teater"
   },
   {
     "id": "direct-royal-arena-2027-03-07--teddy-swims",

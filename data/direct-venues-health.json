@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T19:04:53.693Z",
+  "checkedAt": "2026-12-11T11:17:34.061Z",
   "venues": [
     {
       "venue": "Royal Arena",
@@ -22,13 +22,13 @@
     {
       "venue": "Bremen Teater",
       "previousFuture": 14,
-      "scrapedFuture": 14,
+      "scrapedFuture": 16,
       "status": "ok"
     },
     {
       "venue": "Pumpehuset",
-      "previousFuture": 13,
-      "scrapedFuture": 13,
+      "previousFuture": 12,
+      "scrapedFuture": 12,
       "status": "ok"
     }
   ],
