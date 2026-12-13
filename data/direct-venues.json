@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-12--lil-hawaii-indtager-pumpehuset",
-    "artist": "Lil Hawaii indtager Pumpehuset",
-    "date": "2026-12-12",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/lil-hawaii/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/Lil-Hawaii.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-17--eurohead---buildupbreakdown---scandinavian-star-i-pumpehuset",
     "artist": "Eurohead + Buildupbreakdown + Scandinavian Star i Pumpehuset",
     "date": "2026-12-17",
@@ -140,6 +127,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/vinterbyhaven-2027/",
     "image": "https://pumpehuset.dk/wp-content/uploads/Karaoke-billede-til-web.webp",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-16--fabr-k",
+    "artist": "FABRÄK",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/fabrak-2/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Fabrak_16.09.25_0210-@Sebastian-Vistisen-Toft-kopi-e1788770283382.jpg",
     "source": "Pumpehuset"
   },
   {
