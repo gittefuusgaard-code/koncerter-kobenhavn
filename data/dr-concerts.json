@@ -22,7 +22,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/",
-    "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?width=1600&height=800&v=1dcaafc2c02be10&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -35,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -48,7 +48,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-1/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -61,7 +61,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2847,8 +2847,8 @@
     "source": "DR Koncerthuset"
   },
   {
-    "id": "dr-s-ren-huss-2027-11-20-20-00",
-    "artist": "Søren Huss",
+    "id": "dr-s-ren-huss---danmarks-underholdningsorkester-2027-11-20-20-00",
+    "artist": "Søren Huss & Danmarks Underholdningsorkester",
     "date": "2027-11-20",
     "time": "20:00",
     "venue": "DR Koncerthuset",
