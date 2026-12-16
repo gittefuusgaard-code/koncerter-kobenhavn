@@ -1,18 +1,5 @@
 [
   {
-    "id": "vega-store-vega-2026-12-15-thomas-dybdahl",
-    "artist": "Thomas Dybdahl",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/thomas-dybdahl-2026-12-15",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_ThomasDybdahl_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2026-12-17-infernal",
     "artist": "Infernal",
     "date": "2026-12-17",
@@ -364,19 +351,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2027-02-05-eee-gee",
-    "artist": "eee gee",
-    "date": "2027-02-05",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Udsolgt",
-    "url": "https://vega.dk/event/eee-gee-2027-02-05",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_EeeGee_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2027-02-05-madra-salach",
     "artist": "Madra Salach",
     "date": "2027-02-05",
@@ -387,6 +361,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/madra-salach-2027-02-05",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_MadraSalach_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-02-05-eee-gee",
+    "artist": "eee gee",
+    "date": "2027-02-05",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/eee-gee-2027-02-05",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_EeeGee_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1518,6 +1505,19 @@
     "status": "Udsolgt",
     "url": "https://vega.dk/event/love-shop-2027-05-28",
     "image": "https://payload.vega.dk/media/LoveShop_Hjemmeside_Kalender_2026-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-05-29-bon-entendeur",
+    "artist": "Bon Entendeur",
+    "date": "2027-05-29",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/bon-entendeur-2027-05-29",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_BonEntendeur_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
