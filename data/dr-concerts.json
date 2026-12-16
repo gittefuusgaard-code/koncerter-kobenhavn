@@ -267,7 +267,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-bands-nytaarskoncert/dr-big-bands-nytaarskoncert-med-miho-hazama-cecile-mclorin-salvant-sullivan-fortner/",
     "image": "https://www.drkoncerthuset.dk/media/cm0i0erz/event_32739.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -1053,15 +1053,15 @@
     "source": "DR Koncerthuset"
   },
   {
-    "id": "dr-fireside-talk--sandheden-fra-syge-kvinder-2027-02-22-19-30",
-    "artist": "Fireside Talk: Sandheden fra syge kvinder",
+    "id": "dr-fireside-talk--hvorfor-er-kvindekroppen-stadig-et-mysterium-2027-02-22-19-30",
+    "artist": "Fireside Talk: Hvorfor er kvindekroppen stadig et mysterium",
     "date": "2027-02-22",
     "time": "19:30",
     "venue": "DR Koncerthuset",
     "room": "STUDIE 2",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/fireside-talk-sandheden-fra-syge-kvinder/fireside-talk-sandheden-fra-syge-kvinder-henriette-svarre-nielsen-roja-pakari-og-line-hoffmeyer-modereret-af-emma-holten/",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/fireside-talk-hvorfor-er-kvindekroppen-stadig-et-mysterium/fireside-talk-hvorfor-er-kvindekroppen-stadig-et-mysterium-henriette-svarre-nielsen-roja-pakari-og-line-hoffmeyer-modereret-af-emma-holten/",
     "image": "https://www.drkoncerthuset.dk/media/np0dhif1/event_35539.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
@@ -1495,6 +1495,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-alberte-winding---danmarks-underholdningsorkester-2027-03-15-17-00",
+    "artist": "Alberte Winding & Danmarks Underholdningsorkester",
+    "date": "2027-03-15",
+    "time": "17:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/alberte-winding-danmarks-underholdningsorkester/alberte-winding-danmarks-underholdningsorkester-4-ekstrakoncert/",
+    "image": "https://www.drkoncerthuset.dk/media/ar4hovp1/event_33873.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-alberte-winding---danmarks-underholdningsorkester-2027-03-15-20-30",
     "artist": "Alberte Winding & Danmarks Underholdningsorkester",
     "date": "2027-03-15",
@@ -1528,7 +1541,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/alberte-winding-danmarks-underholdningsorkester/alberte-winding-danmarks-underholdningsorkester-2-ekstrakoncert/",
     "image": "https://www.drkoncerthuset.dk/media/ar4hovp1/event_33873.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -2860,6 +2873,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-s-ren-huss---danmarks-underholdningsorkester-2027-11-21-16-00",
+    "artist": "Søren Huss & Danmarks Underholdningsorkester",
+    "date": "2027-11-21",
+    "time": "16:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss/soeren-huss-danmarks-underholdningsorkester-ekstrakoncert/",
+    "image": "https://www.drkoncerthuset.dk/media/1nsljrl3/event_36126.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-knud-romer---wash-your-dirty-money-with-my-art-2027-12-01-19-30",
     "artist": "Knud Romer & Wash Your Dirty Money With My Art",
     "date": "2027-12-01",
@@ -2883,6 +2909,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/vilma/vilma-naar-du-er-med-juletour/",
     "image": "https://www.drkoncerthuset.dk/media/n0mhdz1v/event_35963.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-thomas-dybdahl-2027-12-18-20-00",
+    "artist": "Thomas Dybdahl",
+    "date": "2027-12-18",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/thomas-dybdahl/thomas-dybdahl/",
+    "image": "https://www.drkoncerthuset.dk/media/h3mcfepb/event_36191.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
