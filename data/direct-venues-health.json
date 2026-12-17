@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T02:02:11.858Z",
+  "checkedAt": "2026-12-17T10:40:03.834Z",
   "venues": [
     {
       "venue": "Royal Arena",
@@ -10,8 +10,8 @@
     {
       "venue": "K.B. Hallen",
       "previousFuture": 37,
-      "scrapedFuture": 37,
-      "status": "ok"
+      "scrapedFuture": 0,
+      "status": "protected"
     },
     {
       "venue": "Amager Bio",
@@ -33,6 +33,7 @@
     }
   ],
   "warnings": [
-    "Royal Arena: scraped 0 of 8 previously stored future events; keeping previous snapshot"
+    "Royal Arena: scraped 0 of 8 previously stored future events; keeping previous snapshot",
+    "K.B. Hallen: scraped 0 of 37 previously stored future events; keeping previous snapshot"
   ]
 }
