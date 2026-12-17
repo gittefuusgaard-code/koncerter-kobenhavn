@@ -22,7 +22,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/",
-    "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?width=1600&height=800&v=1dcaafc2c02be10&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -35,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -48,7 +48,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-1/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -61,7 +61,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -74,7 +74,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-3/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -1729,6 +1729,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-august-h-yen-med-danmarks-underholdningsorkester-2027-04-02-20-00",
+    "artist": "August Høyen med Danmarks Underholdningsorkester",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/august-hoeyen-med-danmarks-underholdningsorkester/august-hoeyen-med-danmarks-underholdningsorkester-ekstrakoncert/",
+    "image": "https://www.drkoncerthuset.dk/media/xrrd5hdn/event_35909.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-the-vernon-spring-2027-04-02-20-30",
     "artist": "The Vernon Spring",
     "date": "2027-04-02",
@@ -1830,6 +1843,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/susanne-sundfoer/susanne-sundfoer/",
     "image": "https://www.drkoncerthuset.dk/media/vq1phdmy/event_36111.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-fireside-talk--million-rklubben-2027-04-13-20-00",
+    "artist": "Fireside Talk: Millionærklubben",
+    "date": "2027-04-13",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/fireside-talk-millionaerklubben/fireside-talk-millionaerklubben/",
+    "image": "https://www.drkoncerthuset.dk/media/2rtnx211/event_36198.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2545,6 +2571,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/fallulah/fallulah/",
     "image": "https://www.drkoncerthuset.dk/media/xv2nqeda/event_35447.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-callas-50-2027-09-19-18-00",
+    "artist": "Callas 50",
+    "date": "2027-09-19",
+    "time": "18:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/callas-50/callas-50/",
+    "image": "https://www.drkoncerthuset.dk/media/ivebvsqw/event_36195.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
