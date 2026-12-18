@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-17--eurohead---buildupbreakdown---scandinavian-star-i-pumpehuset",
-    "artist": "Eurohead + Buildupbreakdown + Scandinavian Star i Pumpehuset",
-    "date": "2026-12-17",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/night-journeys-presents-eurohead-buildupbreakdown-scandinavian-star/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/eurohead.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-18--self-deception---ankor-i-pumpehuset",
     "artist": "Self Deception & Ankor i Pumpehuset",
     "date": "2026-12-18",
@@ -140,6 +127,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/fabrak-2/",
     "image": "https://pumpehuset.dk/wp-content/uploads/Fabrak_16.09.25_0210-@Sebastian-Vistisen-Toft-kopi-e1788770283382.jpg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-20--the-black-dahlia-murder-vender-tilbage-til-pumpehuset",
+    "artist": "The Black Dahlia Murder vender tilbage til Pumpehuset",
+    "date": "2027-01-20",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/the-black-dahlia-murder/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/TBDM_20220702_0008_highres-wide_1000x700-C22website-kopi.jpg",
     "source": "Pumpehuset"
   },
   {
