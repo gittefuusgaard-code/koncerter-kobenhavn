@@ -1092,6 +1092,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-lille-vega-2027-04-12-shudder-to-think",
+    "artist": "Shudder To Think",
+    "date": "2027-04-12",
+    "time": "20:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/shudder-to-think-2027-04-12",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_ShudderToThink_2027-ny-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-store-vega-2027-04-13-morad",
     "artist": "Morad",
     "date": "2027-04-13",
@@ -1222,19 +1235,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-04-22-jadu-heart",
-    "artist": "Jadu Heart",
-    "date": "2027-04-22",
-    "time": "21:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/jadu-heart-2027-04-22",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_Jadu Heart_2027-1-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-04-22-mastodon",
     "artist": "Mastodon",
     "date": "2027-04-22",
@@ -1245,6 +1245,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/mastodon-2027-04-22",
     "image": "https://payload.vega.dk/media/Mastodon Â©William Lacalmontie_3558-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-22-jadu-heart",
+    "artist": "Jadu Heart",
+    "date": "2027-04-22",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/jadu-heart-2027-04-22",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Jadu Heart_2027-1-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1313,19 +1326,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-04-29-papa-e",
-    "artist": "Papa E",
-    "date": "2027-04-29",
-    "time": "21:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/papa-e-2027-04-29",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_2027_PapaE-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-04-29-s-n",
     "artist": "Søn",
     "date": "2027-04-29",
@@ -1336,6 +1336,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/son-2027-04-29",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_SÃ¸n_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-29-papa-e",
+    "artist": "Papa E",
+    "date": "2027-04-29",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/papa-e-2027-04-29",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_2027_PapaE-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1830,6 +1843,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/turboweekend-2027-12-04",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Turboweekend_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-12-08-jonathan",
+    "artist": "JONATHAN",
+    "date": "2027-12-08",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/jonathan-2027-12-08",
+    "image": "https://payload.vega.dk/media/2026_kalender_JONATHAN-1200x630.jpg",
     "source": "VEGA"
   },
   {
