@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr-dreamers--circus-xmas-2026-2026-12-17-20-00",
-    "artist": "Dreamers’ Circus Xmas 2026",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/dreamers-circus-xmas-2026/dreamers-circus-xmas-2026-featuring-sofia-karlsson-ale-moeller/",
-    "image": "https://www.drkoncerthuset.dk/media/uf3kjjpt/event_33845.jpg?width=1600&height=800&v=1dcd3d76ff922e0&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-jul-med-dr-koncertkoret---dr-symfoniorkestrets-messingbl-sere-2026-12-18-19-30",
     "artist": "Jul med DR Koncertkoret & DR Symfoniorkestrets messingblæsere",
     "date": "2026-12-18",
@@ -87,7 +74,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
-    "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/53ifpvtp/pil-gaveide-2026-m-sloejfe_2550x1275.jpg?width=1600&height=800&v=1dd817b4aae99a0&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2392,6 +2379,19 @@
     "source": "DR Koncerthuset"
   },
   {
+    "id": "dr-carola-2027-05-23-19-00",
+    "artist": "Carola",
+    "date": "2027-05-23",
+    "time": "19:00",
+    "venue": "DR Koncerthuset",
+    "room": "STUDIE 2",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/carola/carola-jag-aer-carola-en-musikalisk-livsberaettelse/",
+    "image": "https://www.drkoncerthuset.dk/media/5q0fpueq/event_36234.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
     "id": "dr-iliza-shlesinger-2027-05-29-20-00",
     "artist": "Iliza Shlesinger",
     "date": "2027-05-29",
@@ -2519,6 +2519,19 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/beethoven-orkestret-bonn/beethoven-orkestret-bonn-kaftan-shirinyan-og-beethoven/",
     "image": "https://www.drkoncerthuset.dk/media/43uj4nrk/event_34861.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-rickie-lee-jones-2027-07-06-20-00",
+    "artist": "Rickie Lee Jones",
+    "date": "2027-07-06",
+    "time": "20:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/rickie-lee-jones/rickie-lee-jones-cjf-2027/",
+    "image": "https://www.drkoncerthuset.dk/media/zxnhelgr/event_36220.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -2907,7 +2920,7 @@
     "room": "KONCERTSALEN",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss/soeren-huss-danmarks-underholdningsorkester/",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss-og-danmarks-underholdningsorkester/soeren-huss-danmarks-underholdningsorkester/",
     "image": "https://www.drkoncerthuset.dk/media/1nsljrl3/event_36126.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
@@ -2920,7 +2933,7 @@
     "room": "KONCERTSALEN",
     "genre": "Andet",
     "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss/soeren-huss-danmarks-underholdningsorkester-ekstrakoncert/",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/soeren-huss-og-danmarks-underholdningsorkester/soeren-huss-danmarks-underholdningsorkester-ekstrakoncert/",
     "image": "https://www.drkoncerthuset.dk/media/1nsljrl3/event_36126.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
