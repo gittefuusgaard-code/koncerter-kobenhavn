@@ -1,31 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-18--self-deception---ankor-i-pumpehuset",
-    "artist": "Self Deception & Ankor i Pumpehuset",
-    "date": "2026-12-18",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/self-deception-ankor/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/Self-Deception.jpg",
-    "source": "Pumpehuset"
-  },
-  {
-    "id": "direct-royal-arena-2026-12-18--gilli",
-    "artist": "Gilli",
-    "date": "2026-12-18",
-    "time": "",
-    "venue": "Royal Arena",
-    "room": "Royal Arena",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.royalarena.dk/all-events/gilli-tickets-ae1662359",
-    "image": "https://networksites.livenationinternational.com/networksites/kyzatzc3/img_1868.jpeg",
-    "source": "Royal Arena"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-19--mor-i-pumpehuset",
     "artist": "MOR i Pumpehuset",
     "date": "2026-12-19",
@@ -91,19 +65,6 @@
     "source": "Pumpehuset"
   },
   {
-    "id": "direct-pumpehuset-2027-01-15--vinterbyhaven-vender-tilbage-i-2027",
-    "artist": "Vinterbyhaven vender tilbage i 2027",
-    "date": "2027-01-15",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/vinterbyhaven-2027/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/Karaoke-billede-til-web.webp",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-k-b--hallen-2027-01-15-20-00-reality-awards-2027",
     "artist": "Reality awards 2027",
     "date": "2027-01-15",
@@ -115,6 +76,19 @@
     "url": "https://kbhallen.dk/event/reality-awards-2027_2027-01-15/",
     "image": "https://kbhallen.dk/site/assets/files/5107/reality_awards_2027_16-9.1920x1080.png",
     "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-15--vinterbyhaven-vender-tilbage-i-2027",
+    "artist": "Vinterbyhaven vender tilbage i 2027",
+    "date": "2027-01-15",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/vinterbyhaven-2027/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Karaoke-billede-til-web.webp",
+    "source": "Pumpehuset"
   },
   {
     "id": "direct-pumpehuset-2027-01-16--fabr-k",
@@ -140,6 +114,19 @@
     "status": "Billetter",
     "url": "https://pumpehuset.dk/koncerter/the-black-dahlia-murder/",
     "image": "https://pumpehuset.dk/wp-content/uploads/TBDM_20220702_0008_highres-wide_1000x700-C22website-kopi.jpg",
+    "source": "Pumpehuset"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-21--els-pets",
+    "artist": "Els Pets",
+    "date": "2027-01-21",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/els-pets/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/PETS_horitzontal.jpeg",
     "source": "Pumpehuset"
   },
   {
@@ -234,6 +221,19 @@
     "source": "Bremen Teater"
   },
   {
+    "id": "direct-k-b--hallen-2027-01-30-18-30-bullet-for-my-valentine---plus-very-special-guests--pendulum",
+    "artist": "Bullet For My Valentine - Plus very Special Guests: Pendulum",
+    "date": "2027-01-30",
+    "time": "18:30",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/bullet-for-my-valentine_2027-01-30/",
+    "image": "https://kbhallen.dk/site/assets/files/5011/4201998d_bfmv_press_photo_2.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
     "id": "direct-bremen-teater-2027-01-30-18-00-christian-fuhlendorff",
     "artist": "Christian Fuhlendorff",
     "date": "2027-01-30",
@@ -258,19 +258,6 @@
     "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
     "image": "",
     "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-k-b--hallen-2027-01-30-18-30-bullet-for-my-valentine---plus-very-special-guests--pendulum",
-    "artist": "Bullet For My Valentine - Plus very Special Guests: Pendulum",
-    "date": "2027-01-30",
-    "time": "18:30",
-    "venue": "K.B. Hallen",
-    "room": "K.B. Hallen",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://kbhallen.dk/event/bullet-for-my-valentine_2027-01-30/",
-    "image": "https://kbhallen.dk/site/assets/files/5011/4201998d_bfmv_press_photo_2.1920x1080.jpg",
-    "source": "K.B. Hallen"
   },
   {
     "id": "direct-k-b--hallen-2027-02-06-17-00-the-galactic-darts-showdown",
@@ -598,6 +585,19 @@
     "source": "K.B. Hallen"
   },
   {
+    "id": "direct-k-b--hallen-2027-04-09-20-00-michael--starring-ben---direct-from-the-west-end",
+    "artist": "Michael® Starring Ben - Direct From The West End",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/michael-r-starring-ben_2027-04-09/",
+    "image": "https://kbhallen.dk/site/assets/files/4982/msb_1200x628_image_only.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
     "id": "direct-bremen-teater-2027-04-09-20-30-christian-fuhlendorff",
     "artist": "Christian Fuhlendorff",
     "date": "2027-04-09",
@@ -622,19 +622,6 @@
     "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
     "image": "",
     "source": "Bremen Teater"
-  },
-  {
-    "id": "direct-k-b--hallen-2027-04-09-20-00-michael--starring-ben---direct-from-the-west-end",
-    "artist": "Michael® Starring Ben - Direct From The West End",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "venue": "K.B. Hallen",
-    "room": "K.B. Hallen",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://kbhallen.dk/event/michael-r-starring-ben_2027-04-09/",
-    "image": "https://kbhallen.dk/site/assets/files/4982/msb_1200x628_image_only.1920x1080.jpg",
-    "source": "K.B. Hallen"
   },
   {
     "id": "direct-bremen-teater-2027-04-10-13-00-choir--choir--choir-",
