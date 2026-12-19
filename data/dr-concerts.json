@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr-jul-med-dr-koncertkoret---dr-symfoniorkestrets-messingbl-sere-2026-12-18-19-30",
-    "artist": "Jul med DR Koncertkoret & DR Symfoniorkestrets messingblæsere",
-    "date": "2026-12-18",
-    "time": "19:30",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/jul-med-dr-koncertkoret-dr-symfoniorkestrets-messingblaesere/",
-    "image": "https://www.drkoncerthuset.dk/media/nipbvyvi/event_32693.jpg?width=1600&height=800&v=1dcaafc2c02be10&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-jul-i-ramasjang-2026-12-21-12-00",
     "artist": "Jul i Ramasjang",
     "date": "2026-12-21",
@@ -48,7 +35,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -61,7 +48,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-3/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -74,7 +61,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
-    "image": "https://www.drkoncerthuset.dk/media/53ifpvtp/pil-gaveide-2026-m-sloejfe_2550x1275.jpg?width=1600&height=800&v=1dd817b4aae99a0&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -293,7 +280,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-bands-nytaarskoncert/dr-big-bands-nytaarskoncert-med-miho-hazama-cecile-mclorin-salvant-sullivan-fortner-1/",
     "image": "https://www.drkoncerthuset.dk/media/cm0i0erz/event_32739.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -2571,6 +2558,32 @@
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/beth-gibbons/beth-gibbons-lives-outgrown/",
     "image": "https://www.drkoncerthuset.dk/media/iadehfze/event_35508.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-dr-vokalensemblet---phillip-faber-2027-08-20-19-30",
+    "artist": "DR Vokalensemblet & Phillip Faber",
+    "date": "2027-08-20",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-vokalensemblet-phillip-faber-alsion/dr-vokalensemblet-phillip-faber-den-danske-sangskat/",
+    "image": "https://www.drkoncerthuset.dk/media/5yqlbz4s/event_36232.jpg?mode=crop&width=1200&height=630&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-dr-vokalensemblet---phillip-faber-2027-08-23-19-30",
+    "artist": "DR Vokalensemblet & Phillip Faber",
+    "date": "2027-08-23",
+    "time": "19:30",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-vokalensemblet-phillip-faber/dr-vokalensemblet-phillip-faber-den-danske-sangskat/",
+    "image": "https://www.drkoncerthuset.dk/media/4u3hh3ji/event_36231.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
   },
   {
