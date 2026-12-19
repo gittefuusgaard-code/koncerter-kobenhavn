@@ -1,31 +1,5 @@
 [
   {
-    "id": "vega-lille-vega-2026-12-18-the-ocean",
-    "artist": "The Ocean",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/the-ocean-2026-12-18",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_TheOcean_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
-    "id": "vega-store-vega-2026-12-18-infernal",
-    "artist": "Infernal",
-    "date": "2026-12-18",
-    "time": "19:30",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/infernal-2026-12-18",
-    "image": "https://payload.vega.dk/media/Vega-Kalender-Infernal-2-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2026-12-19-infernal",
     "artist": "Infernal",
     "date": "2026-12-19",
@@ -312,19 +286,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2027-02-04-eee-gee",
-    "artist": "eee gee",
-    "date": "2027-02-04",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/eee-gee-2027-02-04",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_EeeGee_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2027-02-04-sch-fer",
     "artist": "Schæfer",
     "date": "2027-02-04",
@@ -335,6 +296,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/schaefer-2027-02-04",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_SchÃ¦fer_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-02-04-eee-gee",
+    "artist": "eee gee",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/eee-gee-2027-02-04",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_EeeGee_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -673,6 +647,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/madsen-2027-03-04",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_MADSEN_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-03-05-slush-eyes",
+    "artist": "Slush Eyes",
+    "date": "2027-03-05",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/slush-eyes-ekstrakoncert-2027-03-05",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_SlushEyes_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1235,19 +1222,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-store-vega-2027-04-22-mastodon",
-    "artist": "Mastodon",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/mastodon-2027-04-22",
-    "image": "https://payload.vega.dk/media/Mastodon Â©William Lacalmontie_3558-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-lille-vega-2027-04-22-jadu-heart",
     "artist": "Jadu Heart",
     "date": "2027-04-22",
@@ -1258,6 +1232,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/jadu-heart-2027-04-22",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Jadu Heart_2027-1-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-store-vega-2027-04-22-mastodon",
+    "artist": "Mastodon",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/mastodon-2027-04-22",
+    "image": "https://payload.vega.dk/media/Mastodon Â©William Lacalmontie_3558-1200x630.jpg",
     "source": "VEGA"
   },
   {
