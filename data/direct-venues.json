@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-19--mor-i-pumpehuset",
-    "artist": "MOR i Pumpehuset",
-    "date": "2026-12-19",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/mor/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/MOR.jpg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-25--protoned-christmas-rave-2026-i-pumpehuset",
     "artist": "Protoned Christmas Rave 2026 i Pumpehuset",
     "date": "2026-12-25",
@@ -141,6 +128,19 @@
     "url": "https://www.royalarena.dk/all-events/lukas-graham-tickets-ae813886",
     "image": "https://dynamicmedia.livenationinternational.com/u/l/a/4f4e252e-2ec0-4ea9-915a-f4d30cd53ede.png",
     "source": "Royal Arena"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-22--decompression-pr-senterer--mala-i-pumpehuset",
+    "artist": "Decompression præsenterer: Mala i Pumpehuset",
+    "date": "2027-01-22",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/mala/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/Mala-pix1.jpg",
+    "source": "Pumpehuset"
   },
   {
     "id": "direct-k-b--hallen-2027-01-23--airtox-dominance-9-0",
