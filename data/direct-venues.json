@@ -507,6 +507,32 @@
     "source": "K.B. Hallen"
   },
   {
+    "id": "direct-bremen-teater-2027-03-23-20-30-casper-christensen",
+    "artist": "Casper Christensen",
+    "date": "2027-03-23",
+    "time": "20:30",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Udsolgt",
+    "url": "https://www.brementeater.dk/arrangementer/casper-christensen",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
+    "id": "direct-bremen-teater-2027-03-23-18-00-casper-christensen",
+    "artist": "Casper Christensen",
+    "date": "2027-03-23",
+    "time": "18:00",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/casper-christensen",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
     "id": "direct-k-b--hallen-2027-03-27-20-00-megadeth---support--black-label-society---testament",
     "artist": "Megadeth - Support: Black Label Society + Testament",
     "date": "2027-03-27",
@@ -659,6 +685,19 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.brementeater.dk/arrangementer/christian-fuhlendorff",
+    "image": "",
+    "source": "Bremen Teater"
+  },
+  {
+    "id": "direct-bremen-teater-2027-04-15-20-30-adnan",
+    "artist": "Adnan",
+    "date": "2027-04-15",
+    "time": "20:30",
+    "venue": "Bremen Teater",
+    "room": "Bremen Teater",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.brementeater.dk/arrangementer/adnan",
     "image": "",
     "source": "Bremen Teater"
   },
@@ -985,6 +1024,19 @@
     "status": "Billetter",
     "url": "https://kbhallen.dk/event/the-human-league_2027-11-27/",
     "image": "https://kbhallen.dk/site/assets/files/5083/press_photo.1920x1080.jpg",
+    "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-k-b--hallen-2027-12-17-20-00-infernal",
+    "artist": "Infernal",
+    "date": "2027-12-17",
+    "time": "20:00",
+    "venue": "K.B. Hallen",
+    "room": "K.B. Hallen",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://kbhallen.dk/event/infernal_2027-12-17/",
+    "image": "https://kbhallen.dk/site/assets/files/5119/1920x1080.1920x1080.png",
     "source": "K.B. Hallen"
   }
 ]
