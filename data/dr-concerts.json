@@ -1,18 +1,5 @@
 [
   {
-    "id": "dr-jul-i-ramasjang-2026-12-21-12-00",
-    "artist": "Jul i Ramasjang",
-    "date": "2026-12-21",
-    "time": "12:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-jul-i-ramasjang-2026-12-21-16-00",
     "artist": "Jul i Ramasjang",
     "date": "2026-12-21",
@@ -22,6 +9,19 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-1/",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
+    "source": "DR Koncerthuset"
+  },
+  {
+    "id": "dr-jul-i-ramasjang-2026-12-21-12-00",
+    "artist": "Jul i Ramasjang",
+    "date": "2026-12-21",
+    "time": "12:00",
+    "venue": "DR Koncerthuset",
+    "room": "KONCERTSALEN",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/",
     "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
@@ -1112,7 +1112,7 @@
     "venue": "DR Koncerthuset",
     "room": "STUDIE 2",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-band-elsker-weather-report/dr-big-band-elsker-weather-report/",
     "image": "https://www.drkoncerthuset.dk/media/1fpff3u1/event_32743.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -1151,7 +1151,7 @@
     "venue": "DR Koncerthuset",
     "room": "STUDIE 2",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-big-band-elsker-weather-report/dr-big-band-elsker-weather-report-1/",
     "image": "https://www.drkoncerthuset.dk/media/1fpff3u1/event_32743.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
