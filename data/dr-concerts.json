@@ -1,31 +1,5 @@
 [
   {
-    "id": "dr-jul-i-ramasjang-2026-12-21-16-00",
-    "artist": "Jul i Ramasjang",
-    "date": "2026-12-21",
-    "time": "16:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-1/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
-    "id": "dr-jul-i-ramasjang-2026-12-21-12-00",
-    "artist": "Jul i Ramasjang",
-    "date": "2026-12-21",
-    "time": "12:00",
-    "venue": "DR Koncerthuset",
-    "room": "KONCERTSALEN",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
-    "source": "DR Koncerthuset"
-  },
-  {
     "id": "dr-jul-i-ramasjang-2026-12-22-12-00",
     "artist": "Jul i Ramasjang",
     "date": "2026-12-22",
@@ -35,7 +9,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -48,7 +22,7 @@
     "genre": "Andet",
     "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-3/",
-    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?mode=crop&width=1200&height=630&quality=80",
+    "image": "https://www.drkoncerthuset.dk/media/1ecl2mxe/event_33732.jpg?width=1600&height=800&v=1dcde0d2d002e80&quality=80",
     "source": "DR Koncerthuset"
   },
   {
@@ -85,7 +59,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil/",
     "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -98,7 +72,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Venteliste",
+    "status": "Billetter",
     "url": "https://www.drkoncerthuset.dk/kalender/2026/pil/pil-1/",
     "image": "https://www.drkoncerthuset.dk/media/5elobeq5/event_33106.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
@@ -1125,7 +1099,7 @@
     "venue": "DR Koncerthuset",
     "room": "KONCERTSALEN",
     "genre": "Andet",
-    "status": "Billetter",
+    "status": "Venteliste",
     "url": "https://www.drkoncerthuset.dk/kalender/2027/stjerner-striber-live/stjerner-striber-live-gruppedebrief-om-verdens-uorden/",
     "image": "https://www.drkoncerthuset.dk/media/4f2b5v4g/event_36116.jpg?mode=crop&width=1200&height=630&quality=80",
     "source": "DR Koncerthuset"
