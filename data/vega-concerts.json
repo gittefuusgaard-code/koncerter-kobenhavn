@@ -403,6 +403,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-lille-vega-2027-02-19-jazzkamikaze",
+    "artist": "JazzKamikaze",
+    "date": "2027-02-19",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/jazzkamikaze-2027-02-19",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_JazzKamikaze_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-store-vega-2027-02-20-club-live",
     "artist": "CLUB LIVE",
     "date": "2027-02-20",
@@ -858,6 +871,19 @@
     "source": "VEGA"
   },
   {
+    "id": "vega-store-vega-2027-04-01-andreas-odbjerg-2--ekstrakoncert",
+    "artist": "Andreas Odbjerg 2. ekstrakoncert",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "venue": "Store VEGA",
+    "room": "Store VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/andreas-odbjerg-2-ekstrakoncert-2027-04-01",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_AndreasOdbjerg_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
     "id": "vega-lille-vega-2027-04-01-kn-gt",
     "artist": "Knægt",
     "date": "2027-04-01",
@@ -871,19 +897,6 @@
     "source": "VEGA"
   },
   {
-    "id": "vega-lille-vega-2027-04-02-synne-vo",
-    "artist": "Synne Vo",
-    "date": "2027-04-02",
-    "time": "21:00",
-    "venue": "Lille VEGA",
-    "room": "Lille VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/synne-vo-2027-04-02",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_SynneVo_2027-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-04-02-andreas-odbjerg",
     "artist": "Andreas Odbjerg",
     "date": "2027-04-02",
@@ -894,6 +907,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/andreas-odbjerg-2027-04-02",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_AndreasOdbjerg_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-02-synne-vo",
+    "artist": "Synne Vo",
+    "date": "2027-04-02",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/synne-vo-2027-04-02",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_SynneVo_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
@@ -1765,6 +1791,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/turboweekend-2027-12-04",
     "image": "https://payload.vega.dk/media/VEGA_Kalender_Turboweekend_2027-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-12-04-kamelen",
+    "artist": "Kamelen",
+    "date": "2027-12-04",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/kamelen-2027-12-04",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Kamelen_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
