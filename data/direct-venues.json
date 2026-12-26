@@ -1,18 +1,5 @@
 [
   {
-    "id": "direct-pumpehuset-2026-12-25--protoned-christmas-rave-2026-i-pumpehuset",
-    "artist": "Protoned Christmas Rave 2026 i Pumpehuset",
-    "date": "2026-12-25",
-    "time": "",
-    "venue": "Pumpehuset",
-    "room": "Pumpehuset",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://pumpehuset.dk/koncerter/protoned-christmas-rave-5/",
-    "image": "https://pumpehuset.dk/wp-content/uploads/c279267c-2169-4f6d-8017-cc93eeec936d.jpeg",
-    "source": "Pumpehuset"
-  },
-  {
     "id": "direct-pumpehuset-2026-12-29--christian-br-ns-fejrer-25--rs-jubil-um-i-pumpehuset",
     "artist": "Christian Brøns fejrer 25 års jubilæum i Pumpehuset",
     "date": "2026-12-29",
@@ -154,6 +141,19 @@
     "url": "https://kbhallen.dk/event/airtox-dominance-9.0_2027-01-23/",
     "image": "https://kbhallen.dk/site/assets/files/5035/image01165.1648x863.jpeg",
     "source": "K.B. Hallen"
+  },
+  {
+    "id": "direct-pumpehuset-2027-01-23--lifesick-spiller-i-pumpehuset",
+    "artist": "Lifesick spiller i Pumpehuset",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "Pumpehuset",
+    "room": "Pumpehuset",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://pumpehuset.dk/koncerter/lifesick/",
+    "image": "https://pumpehuset.dk/wp-content/uploads/LIFESICK_01-e1779887736866.jpg",
+    "source": "Pumpehuset"
   },
   {
     "id": "direct-royal-arena-2027-01-24--aespa",
