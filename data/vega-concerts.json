@@ -1,18 +1,5 @@
 [
   {
-    "id": "vega-store-vega-2026-12-28-sort-sol",
-    "artist": "Sort Sol",
-    "date": "2026-12-28",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_SortSol_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2026-12-29-outlandish",
     "artist": "Outlandish",
     "date": "2026-12-29",
@@ -1011,6 +998,19 @@
     "status": "Billetter",
     "url": "https://vega.dk/event/marie-key-2027-04-09",
     "image": "https://payload.vega.dk/media/2026_Kalender_09_04_MarieKey-1200x630.jpg",
+    "source": "VEGA"
+  },
+  {
+    "id": "vega-lille-vega-2027-04-09-maluda",
+    "artist": "Maluda",
+    "date": "2027-04-09",
+    "time": "21:00",
+    "venue": "Lille VEGA",
+    "room": "Lille VEGA",
+    "genre": "Andet",
+    "status": "Billetter",
+    "url": "https://vega.dk/event/maluda-2027-04-09",
+    "image": "https://payload.vega.dk/media/VEGA_Kalender_Maluda_2027-1200x630.jpg",
     "source": "VEGA"
   },
   {
