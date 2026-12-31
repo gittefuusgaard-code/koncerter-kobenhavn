@@ -1,18 +1,5 @@
 [
   {
-    "id": "vega-store-vega-2026-12-30-magtens-korridorer",
-    "artist": "Magtens Korridorer",
-    "date": "2026-12-30",
-    "time": "20:00",
-    "venue": "Store VEGA",
-    "room": "Store VEGA",
-    "genre": "Andet",
-    "status": "Billetter",
-    "url": "https://vega.dk/event/magtens-korridorer-2026-12-30",
-    "image": "https://payload.vega.dk/media/VEGA_Kalender_MagtensKorridorer_2026-1200x630.jpg",
-    "source": "VEGA"
-  },
-  {
     "id": "vega-store-vega-2027-01-08-syl-til--bningskoncert",
     "artist": "SYL til åbningskoncert",
     "date": "2027-01-08",
